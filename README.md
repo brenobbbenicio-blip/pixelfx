@@ -19,6 +19,9 @@ palette, and start a browser game from it.
 [the skill](#the-skill) · [make your own](#make-your-own) · [publish it on patch](#publish-it-on-patch) ·
 [how it works](#how-it-works)
 
+**[Estúdio Visual · guia em português](ESTUDIO-VISUAL.md)** adds a design director and seven
+specialists for images, vector art, video, GIFs, Three.js, pixel art and visual review in Codex and Claude Code.
+
 The method is [Hugo Duprez](https://x.com/HugoDuprez)'s, from [How to make (good) pixel art effects with
 Claude](https://www.spritefusion.com/blog/how-to-make-good-pixel-art-effects-with-claude): code is clay, trust your
 eyes, feed your references. His [open-source effects](https://www.spritefusion.com/pixel-art-vfx) at Sprite Fusion
